@@ -1,0 +1,22 @@
+use Member_ST10446607
+
+db.Member.insertMany([
+{
+MemberName: "Debbie",
+MemberSurname: "Theart",
+dateOfBirth: "1980-03-17"
+},
+
+{
+Member Name: "Thomas",
+Member Surname: "Duncan",
+dateOfBirth: "1976-03-12"
+}
+]}
+
+db.Member.find()
+
+db.Member.find(
+{dateOfBirth {Sgt"1979-01-12"}}
+}
+
